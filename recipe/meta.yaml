@@ -3,7 +3,7 @@
 
 package:
   name: r-survivalroc
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 8174afebaf239dfda979c8c7e1e219624576d577c983ae787fbd2785b4ccd15c
 
 build:
-  number: 4
+  number: 5
   rpaths:
     - lib/R/lib/
     - lib/
